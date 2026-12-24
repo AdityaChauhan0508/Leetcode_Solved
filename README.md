@@ -507,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/AdityaChauhan0508/Leetcode_Solved/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/AdityaChauhan0508/Leetcode_Solved/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/AdityaChauhan0508/Leetcode_Solved/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AdityaChauhan0508/Leetcode_Solved/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AdityaChauhan0508/Leetcode_Solved/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -913,4 +914,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/AdityaChauhan0508/Leetcode_Solved/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AdityaChauhan0508/Leetcode_Solved/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
